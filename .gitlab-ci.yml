@@ -1,4 +1,4 @@
-image: paulwarfie/comp1110-2022-s1-gitlab-ci:0.1.0
+image: paulwarfie/comp1110-2023-s1-gitlab-ci:0.1.0
 
 stages:
   - checksum
